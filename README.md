@@ -1,3 +1,5 @@
+[!WARNING] @arcjet/deno is deprecated and receives no further updates. On Deno, use @arcjet/node with a node:http server, which Deno runs through its Node.js compatibility layer. The rest of this README documents the deprecated package.
+
 <!-- markdownlint-disable MD033 MD041 -->
 <a href="https://arcjet.com" target="_arcjet-home">
   <picture>
